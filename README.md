@@ -17,15 +17,13 @@ And lastly, you will have to modify your avatar and add some blendtrees so your 
 
 ### Quick demo video
 
+https://github.com/user-attachments/assets/07540ab2-77f4-4dd1-be79-bc59c72b4d09
 
-
-https://github.com/user-attachments/assets/52168c52-b3f5-4122-8964-467893082e03
 
 
 In the VRChat video above, you can also see the "OSC debug" values shown in the top left corner (the two squares with values 0.0, 0.5 and 1.0), and how they correspond with the movement of the toes.
 
-
-https://github.com/user-attachments/assets/d189bf97-c6d0-47d8-8f5b-3956b5103565
+https://github.com/user-attachments/assets/5baa6da8-75ec-4f91-ad22-bf34b7dabf86
 
 
 ### Showcase pictures
@@ -618,25 +616,26 @@ I know next to nothing when it comes to modifying VRChat avatars in Unity/Blende
 ### Sensor slider pin snapping off
 
 - This might happen. I suspect the original rubber band is too tight, and the plastic pin on the linear sensor can't handle the force.
-  * ![broken_pin_1](https://github.com/user-attachments/assets/e26f3d8c-9e0d-4a63-acb3-49a425e8385e)
+  * <img width="1022" height="521" alt="broken_pin_1" src="https://github.com/user-attachments/assets/069305bd-98be-44b7-b384-c6bc5c133df1" />
+
 
 - The fix I came up with relies on the fact that there is a hole in the plastic slider where the pin snapped off. Start by threading a sewing thread through the hole.
-  * ![broken_pin_2](https://github.com/user-attachments/assets/c302105e-6f82-4f51-90bf-773e521c1813)
+  * <img width="1205" height="690" alt="broken_pin_2" src="https://github.com/user-attachments/assets/eb434cdd-8f38-4001-93f0-91648deb9d1e" />
 
 - Next you will need some DIY jewelry bits, or just a simple thin metal wire that you can bend into the desired shape. These are the jewelry bits I bought at a hobby store for ~$10. You can probably get these much cheaper on aliexpress or a similar site.
-  * ![broken_pin_parts](https://github.com/user-attachments/assets/1355f19c-21e8-4fad-af75-6619ff308c44)
+  * <img width="765" height="819" alt="broken_pin_parts" src="https://github.com/user-attachments/assets/63442c70-ede9-43ef-b851-c5d6852a8394" />
+
 - I used a different rubber band this time. It is about 1.5mm in diameter, and it appears to have 4 rubber strands inside the polyester shell. I had this laying around at home, but it can probably be bought at hobby stores and stores that sell sewing supplies.
-  * ![broken_pin_parts_rb](https://github.com/user-attachments/assets/6e56daf3-3c47-4eff-b49b-74b5374de051)
+  * <img width="518" height="339" alt="broken_pin_parts_rb" src="https://github.com/user-attachments/assets/4dca933c-936b-4b57-98cc-83e9d5f57a09" />
 
 - I clipped one of the carabiners' small hoops and threaded it on to the plastic slider as tightly as I could. I looped the thread 3 times through the hole and the hoop for extra strength. I wanted as little slack as possible.
-  * ![20241225_150422 jpg 6664c7ef09f040dbbeb7ecbb96fbca29](https://github.com/user-attachments/assets/5ac938a0-2577-4f31-b5ba-3fd991e5a32a)
+  * <img width="1017" height="1000" alt="399557402-5ac938a0-2577-4f31-b5ba-3fd991e5a32a" src="https://github.com/user-attachments/assets/1cdee9e5-c75f-44f0-8b9b-ac381b98b29c" />
 
 - I added one 4mm singular loop (marked as "1" in the picture below) through the one that is threaded onto the slider, then attached the string that connects to the toes on on side, and on the other side I attached the rubber band.
-  * ![broken_pin_fix_1](https://github.com/user-attachments/assets/6f5da27c-d91a-4215-a91d-7edb208fb8ee)
+  * <img width="637" height="850" alt="broken_pin_fix_1" src="https://github.com/user-attachments/assets/432b5489-65d6-430f-90b1-1ddedb767c15" />
 
 - The rubber band loops over the sensor twice, this gives it more play and thus giving the band more length, which in turn means that it needs less force to keep the slider under constant tension. The length of the rubber band is controled by adding or removing the hoops on the end that attaches to the 20mm screw. No reprinting of the box is required, as there is already an alternative "nook" printed on the side opposite of the 20mm screw.
-  * ![broken_pin_fix_2](https://github.com/user-attachments/assets/a04fcd5b-1be9-42ed-be2b-fb6ee75f394d)
-
+  * <img width="952" height="584" alt="broken_pin_fix_2" src="https://github.com/user-attachments/assets/914878dc-16ff-40f3-b9ac-24546ede9e35" />
 
 - This fix seems to be working fine. It still provides the needed tension, but at a lesser force than the green rubber bands. Now I can more easily vary the length of the rubber band, and have made a more modular design to the string with the carabiners, which should make future modifications easier.
 ---
