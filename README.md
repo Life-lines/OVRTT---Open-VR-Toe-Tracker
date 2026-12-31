@@ -13,6 +13,9 @@ On your PC, you will have to run the OVRTTconsole to receive and send that data 
 
 And lastly, you will have to modify your avatar and add some blendtrees so your toes can move. Your avatar needs enough space in it's parameters settings to fit two Float type parameters.
 
+### This project was reuploaded.
+I decided to reupload this project without the releases that contained the executable files. To get the OVRTTconsole executable you will now need to build it from source. Note that this project uses .NET 7, which no longer receives security updates.
+
 ---
 
 ### Quick demo video
@@ -49,7 +52,7 @@ https://github.com/user-attachments/assets/5baa6da8-75ec-4f91-ad22-bf34b7dabf86
 Great, the full part list and how to assemble guide is provided below. 
 
 ## IMPORTANT, READ THIS BEFORE CONTINUING:
-The OVRTTconsole application uses 32feet/InTheHand library to connect to BLE devices. I was unable to get the library to work with newer versions of .NET, and have had to rely on .NET 7.0 to get the library to work. As of May 2024, Microsoft is no longer supporting .NET 7.0, which means no more security updates for this version of the runtime. The OVRTTconsole executable in the releases is published with all the necessary requirements inside the .exe file (hence it's large size, considering the actual program is rather simple). If that is not to your liking, you're welcome to create your own version (that ideally does not rely on .NET 7.0) with the provided source code and Visual Studio project files, or if you have the know-how, you can create your own solution from scratch!
+The OVRTTconsole application uses 32feet/InTheHand library to connect to BLE devices. I was unable to get the library to work with newer versions of .NET, and have had to rely on .NET 7.0 to get the library to work. As of May 2024, Microsoft is no longer supporting .NET 7.0, which means no more security updates for this version of the runtime. ~~The OVRTTconsole executable in the releases is published with all the necessary requirements inside the .exe file (hence it's large size, considering the actual program is rather simple).~~ OVRTTconose is no longer available in the releases, you WILL have to build from source yourself. If that is not to your liking, you're welcome to create your own version (that ideally does not rely on .NET 7.0) with the provided source code and Visual Studio project files, or if you have the know-how, you can create your own solution from scratch!
 
 ### ALSO IMPORTANT:
 When you first run the OVRTTconsole.exe application (and after it properly connects to the trackers), you might also receive a prompt asking whether you want to allow the application to access home/private and/or public networks. Since OSC is a network protocol, you will likely need to allow the application to use home/private networks, otherwise you may encounter issues when sending data to VRChat via OSC. The OVRTTconsole application does not need access to public networks. These settings can always be changed in the Windows Firewall configuration.
@@ -58,7 +61,7 @@ The OVRTTconsole also needs file reading permissions to read the config file and
 
 All of the source code for the OVRTTconsole is provided, as is the project file if you wish to import it into Visual Studio. If you do not trust the precompiled executable in the releases page, you can always download the project source, check the code, and build the executable yourself.
 
-### I do NOT recommend downloading the OVRTTconsole executable from any other sources than this GitHub repository releases page. Do not run untrusted applications on your computer!
+~~I do NOT recommend downloading the OVRTTconsole executable from any other sources than this GitHub repository releases page. Do not run untrusted applications on your computer!~~ OVRTTconose is no longer available in the releases, you WILL have to build from source yourself.
 
 ## GENERAL DISCLAIMER/WARNING:
 As I am writing this how-to guide, I realize I cannot provide a warning and disclaimer for every single process involved in the project. So this is a general "only do this if you know what you're doing" disclaimer. Assembling electronic components can be dangerous. Only do this if you have prior experience and know you can do it safely. Take great care when using any sharp and/or otherwise dangerous tools. Use proper safety equipment, and take good care of the batteries. Don't use soldering equipment, drills and other high powered tools if you don't know how to use them safely. If somethings seems like a bad idea, it probably is. Don't hurt yourself or damage your property. If you don't know how to use or do something, ask a friend/acquaintance/family member with experience to help you. There could be mistakes in this guide, again, if something seems like a bad idea, it probably is, so if you spot an error in this guide, especially one that might carry risk of harm, drop a comment in th issues section.
@@ -329,7 +332,7 @@ Make sure Bluetooth is enabled on your PC.
 
 Turn on both trackers.
 
-Run the OVRTTconsole.exe file.
+Build then run the OVRTTconsole.exe file.
 
 OVRTT console should start and automatically connect and subscribe to both trackers.
 It might take up to 30sec for the console to find the proper BLE signals and connect to them. During this time, the console might appear unresponsive. If no connection can be established after around 30sec, the console should relay this and you can 'e' to exit, then start the OVRTT console again.
@@ -457,7 +460,7 @@ The default values in the OVRTT console can be viewed in the program source code
 
 To reset the config file, delete (or rename) the config file from the folder where the OVRTTconsole.exe is located, and then run the console, this should create a new config.conf file with all the required default values filled out.
 
-Alternatively, you can re-download the release from the GitHub page, and extract the config file to overwrite the one that is located in the same folder as the OVRTT console executable.
+~~Alternatively, you can re-download the release from the GitHub page, and extract the config file to overwrite the one that is located in the same folder as the OVRTT console executable.~~ Releases are no longer available, the config file can be reset as described above.
 
 The config file is read only once, when the OVRTT console is started.
 
@@ -591,7 +594,7 @@ I know next to nothing when it comes to modifying VRChat avatars in Unity/Blende
 - Make sure the port and IP are properly set in the config file
 
 - ~~Initially I've had issues sending test data directly to VRChat via the OVRTTconsole. I haven't been able to find the culprit, but using an OSC router seemed to fix that issue. I highly recommend using VRCOSC, even if you only use one device to send data, and no devices to receive OSC data. You can disable all other functionality of VRCOSC and only use the OSC router. I believe there are other OSC routers out there, but I haven't used anything other than VRCOSC.~~
-  * This has been fixed in version v1.0.1. You can find it in the latest release. The OVRTTconsole should now send data directly to VRChat without the need for extra routing.
+  * This has been fixed in version v1.0.1. ~~You can find it in the latest release.~~ OVRTTconose is no longer available in the releases, you WILL have to build from source yourself, this fix is included in the source. The OVRTTconsole should now send data directly to VRChat without the need for extra routing.
 
 - Using the VRChat in-game OSC debugger can be quite helpful at troubleshooting your issues. If the OVRTT console is running as expected, you should be able to see the two parameters being sent to the game via the OVRTTconsole. If your trackers are working as expected and the configuration of the OVRTTconsole is correct, you should see the values change in real time in the VRChat OSC debugger.
 
@@ -617,7 +620,6 @@ I know next to nothing when it comes to modifying VRChat avatars in Unity/Blende
 
 - This might happen. I suspect the original rubber band is too tight, and the plastic pin on the linear sensor can't handle the force.
   * <img width="1022" height="521" alt="broken_pin_1" src="https://github.com/user-attachments/assets/069305bd-98be-44b7-b384-c6bc5c133df1" />
-
 
 - The fix I came up with relies on the fact that there is a hole in the plastic slider where the pin snapped off. Start by threading a sewing thread through the hole.
   * <img width="1205" height="690" alt="broken_pin_2" src="https://github.com/user-attachments/assets/eb434cdd-8f38-4001-93f0-91648deb9d1e" />
